@@ -1,19 +1,13 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.49 — Android — 2026-11-28
-
-### New
-
-- A fresh new look
-- Favorites are now My List
-- A redesigned phone remote with what's playing, a channel list and easier controls
+## 0.1.50 — Android — 2026-11-30
 
 ### Improved
 
-- Home opens instantly with your saved library
-- Steadier loading of channels, movies and series
-- The phone remote connects faster and shows movie posters
-- A smaller, faster app
+- Smoother TV Guide, even with very large guides
+- Clearer messages when a channel can't play, and fewer interruptions from your provider
+- Saved logins are better protected on your device
+- After an update, a notification lets you open the app again in one tap
 
 ### Fixed
 
