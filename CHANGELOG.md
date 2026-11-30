@@ -1,16 +1,16 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.50 — Android — 2026-11-30
+## 0.1.51 — Android — 2026-11-30
 
 ### Improved
 
-- Smoother TV Guide, even with very large guides
-- Clearer messages when a channel can't play, and fewer interruptions from your provider
-- Saved logins are better protected on your device
-- After an update, a notification lets you open the app again in one tap
+- Picture size now works on Android TV and Fire TV, and stays as you set it
+- Easier-to-read Skip intro button and player labels on TV
+- Text and buttons keep the right size on Android TV and Fire TV
 
 ### Fixed
 
+- Fixed loading that could stall after your device changed its clock
 - Bug fixes and performance improvements
 
 ## 0.1.48 — Desktop — 2026-11-24
