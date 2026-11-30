@@ -13,15 +13,23 @@
 - Fixed loading that could stall after your device changed its clock
 - Bug fixes and performance improvements
 
-## 0.1.48 — Desktop — 2026-11-24
+## 0.1.49 — Desktop — 2026-11-30
+
+### New
+
+- A fresh new look, with a new sidebar and redesigned screens
+- Control the app from your phone with the redesigned phone remote
+- Rename the phones paired as remotes
 
 ### Improved
 
-- Your library is ready as soon as you finish setup
-- Smoother search
+- Smoother TV Guide, even with very large guides
+- Clearer messages when a channel can't play, and fewer interruptions from your provider
+- Easier-to-read player buttons and labels
 
 ### Fixed
 
+- Fixed the app sometimes staying on the loading screen at start
 - Bug fixes and performance improvements
 
 ## 0.1.51 — Samsung TV — 2026-11-24
