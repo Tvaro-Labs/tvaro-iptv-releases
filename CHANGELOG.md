@@ -39,17 +39,18 @@
 - Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
-## 0.1.52 — LG TV — 2026-12-01
+## 0.1.53 — LG TV — 2026-12-01
+
+### New
+
+- A new Accounts screen: choose an account on the left and see its subscription, connections and library on the right
 
 ### Improved
 
-- Channels start faster when you switch between them
-- More channels play instead of showing an error
-- The Guide and Menu buttons on your LG remote now work in the app
+- Settings now look the same on every device, with options grouped together
 
 ### Fixed
 
-- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.29 — TV Manager — 2026-11-23
