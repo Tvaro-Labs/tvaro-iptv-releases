@@ -12,23 +12,17 @@
 - Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
-## 0.1.49 — Desktop — 2026-11-30
-
-### New
-
-- A fresh new look, with a new sidebar and redesigned screens
-- Control the app from your phone with the redesigned phone remote
-- Rename the phones paired as remotes
+## 0.1.50 — Desktop — 2026-12-01
 
 ### Improved
 
-- Smoother TV Guide, even with very large guides
-- Clearer messages when a channel can't play, and fewer interruptions from your provider
-- Easier-to-read player buttons and labels
+- Channels start faster when you switch between them
+- Movies and episodes continue exactly where you left off
+- [Linux] Your logins are now kept in your system's secure storage
 
 ### Fixed
 
-- Fixed the app sometimes staying on the loading screen at start
+- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.52 — Samsung TV — 2026-12-01
