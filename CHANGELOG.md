@@ -12,17 +12,20 @@
 - Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
-## 0.1.50 — Desktop — 2026-12-01
+## 0.1.51 — Desktop — 2026-12-01
+
+### New
+
+- A new Accounts screen: pick an account on the left and see its subscription, connections and library on the right
 
 ### Improved
 
-- Channels start faster when you switch between them
-- Movies and episodes continue exactly where you left off
-- [Linux] Your logins are now kept in your system's secure storage
+- Settings now look the same on every device, with options grouped together
+- Your chosen player style works again on desktop
 
 ### Fixed
 
-- Test connection now shows the right result for accounts at their limit
+- Moving the mouse over the Home rows no longer scrolls the page
 - Bug fixes and performance improvements
 
 ## 0.1.52 — Samsung TV — 2026-12-01
