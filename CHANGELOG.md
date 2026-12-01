@@ -32,14 +32,18 @@
 - Fixed the app sometimes staying on the loading screen at start
 - Bug fixes and performance improvements
 
-## 0.1.51 — Samsung TV — 2026-11-24
+## 0.1.52 — Samsung TV — 2026-12-01
 
 ### Improved
 
-- Your library is ready as soon as you finish setup
+- Channels start faster when you switch between them
+- More channels play instead of showing an error
+- Smoother artwork and easier-to-read buttons
 
 ### Fixed
 
+- Picture size now tells you when a video already fits your screen
+- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.52 — LG TV — 2026-12-01
