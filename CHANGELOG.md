@@ -1,15 +1,17 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.52 — Android — 2026-12-01
+## 0.1.53 — Android — 2026-12-01
+
+### New
+
+- A new Accounts screen: tap an account to see its subscription, connections and library
 
 ### Improved
 
-- Channels start faster when you switch between them
-- Movies and episodes continue exactly where you left off
+- Settings now look the same on every device, with options grouped together
 
 ### Fixed
 
-- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.51 — Desktop — 2026-12-01
