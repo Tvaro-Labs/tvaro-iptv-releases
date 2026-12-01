@@ -42,14 +42,17 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.51 — LG TV — 2026-11-24
+## 0.1.52 — LG TV — 2026-12-01
 
 ### Improved
 
-- Your library is ready as soon as you finish setup
+- Channels start faster when you switch between them
+- More channels play instead of showing an error
+- The Guide and Menu buttons on your LG remote now work in the app
 
 ### Fixed
 
+- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.29 — TV Manager — 2026-11-23
