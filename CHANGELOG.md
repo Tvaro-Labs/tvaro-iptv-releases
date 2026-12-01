@@ -1,16 +1,15 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.51 — Android — 2026-11-30
+## 0.1.52 — Android — 2026-12-01
 
 ### Improved
 
-- Picture size now works on Android TV and Fire TV, and stays as you set it
-- Easier-to-read Skip intro button and player labels on TV
-- Text and buttons keep the right size on Android TV and Fire TV
+- Channels start faster when you switch between them
+- Movies and episodes continue exactly where you left off
 
 ### Fixed
 
-- Fixed loading that could stall after your device changed its clock
+- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.49 — Desktop — 2026-11-30
