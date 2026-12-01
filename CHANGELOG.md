@@ -30,18 +30,18 @@
 - Moving the mouse over the Home rows no longer scrolls the page
 - Bug fixes and performance improvements
 
-## 0.1.52 — Samsung TV — 2026-12-01
+## 0.1.53 — Samsung TV — 2026-12-01
+
+### New
+
+- A new Accounts screen: choose an account on the left and see its subscription, connections and library on the right
 
 ### Improved
 
-- Channels start faster when you switch between them
-- More channels play instead of showing an error
-- Smoother artwork and easier-to-read buttons
+- Settings now look the same on every device, with options grouped together
 
 ### Fixed
 
-- Picture size now tells you when a video already fits your screen
-- Test connection now shows the right result for accounts at their limit
 - Bug fixes and performance improvements
 
 ## 0.1.53 — LG TV — 2026-12-01
