@@ -1,18 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.53 — Android — 2026-12-01
-
-### New
-
-- A new Accounts screen: tap an account to see its subscription, connections and library
-
-### Improved
-
-- Settings now look the same on every device, with options grouped together
+## 0.1.54 — Android — 2026-12-02
 
 ### Fixed
 
-- Bug fixes and performance improvements
+- Picture size in the player now responds on Fire TV and Android TV, including Fit, Fill and the sizes you saved in Settings
 
 ## 0.1.51 — Desktop — 2026-12-01
 
