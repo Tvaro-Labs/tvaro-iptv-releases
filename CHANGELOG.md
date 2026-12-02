@@ -1,10 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.55 — Android — 2026-12-02
+## 0.1.56 — Android — 2026-12-02
 
 ### Fixed
 
-- Fit and Fill in the player show the full picture again on Fire TV and Android TV
+- The full picture shows on Fire TV and Android TV
 
 ## 0.1.51 — Desktop — 2026-12-01
 
