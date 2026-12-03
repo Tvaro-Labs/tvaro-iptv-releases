@@ -38,12 +38,11 @@
 - Subtitles stay available when the next video starts
 - Saved shows and continue watching open again after the update
 
-## 0.1.29 — TV Manager — 2026-11-23
+## 0.1.30 — TV Manager — 2026-12-03
 
-### Improved
+### Fixed
 
-- Settings sections now sit in a sidebar, with Help and About on their own
-- A cleaner look for dialogs
+- Saved TV sign-ins stay in place when the computer lock changes
 
 ## 0.1.31 — TV Manager for Android — 2026-11-23
 
