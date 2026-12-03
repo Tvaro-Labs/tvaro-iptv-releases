@@ -1,10 +1,15 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.57 — Android — 2026-12-03
+## 0.1.58 — Android — 2026-12-03
 
 ### Fixed
 
-- Fire TV shows the wide app banner on the home screen
+- On a television, pointing at a category no longer opens the side menu
+
+### Improved
+
+- My List, Home rows and channel tiles match your other screens
+- A movie shows the time left
 
 ## 0.1.51 — Desktop — 2026-12-01
 
