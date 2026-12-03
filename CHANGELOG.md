@@ -22,19 +22,12 @@
 - Moving the mouse over the Home rows no longer scrolls the page
 - Bug fixes and performance improvements
 
-## 0.1.53 — Samsung TV — 2026-12-01
-
-### New
-
-- A new Accounts screen: choose an account on the left and see its subscription, connections and library on the right
-
-### Improved
-
-- Settings now look the same on every device, with options grouped together
+## 0.1.54 — Samsung TV — 2026-12-03
 
 ### Fixed
 
-- Bug fixes and performance improvements
+- Series in your library open again after the app updates
+- A current Samsung TV keeps the full home screen and animations
 
 ## 0.1.53 — LG TV — 2026-12-01
 
