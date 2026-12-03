@@ -17,11 +17,11 @@
 
 - The live picture no longer has a band across it
 
-## 0.1.57 — Samsung TV — 2026-12-03
+## 0.1.58 — Samsung TV — 2026-12-03
 
 ### Fixed
 
-- The small player shows the whole picture
+- Series open and play
 
 ## 0.1.57 — LG TV — 2026-12-03
 
