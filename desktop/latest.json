@@ -1,34 +1,27 @@
 {
-  "version": "0.1.54",
-  "notes": "### New\n\n- A private connection can be added while signing in",
-  "pub_date": "2026-12-03T16:22:19.789Z",
+  "version": "0.1.55",
+  "notes": "### New\n\n- A proxy can be added while signing in\n\n### Improved\n\n- Adding a private connection while signing in looks like the rest of the app",
+  "pub_date": "2026-12-03T17:14:50.001Z",
   "held": {
-    "macos": "0.1.49"
+    "macos": "0.1.49",
+    "linux-appimage": "0.1.54"
   },
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aS84U3ZOR2lXRS9LK202U3hjSTBIK2Vjai85ZmxHTFYrQVoveGRZK1pnZ0lMaGhMUDFUTUROM2hRUkxnVjVJTmpTcFNSb2VtTzBGbnlkdnFSS2N3aXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0MzM0CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNTQKcnVuVjYyWkhBSWFsWFQvT0lLeFArRGIyRHRIcGNvaEUrYmJuUC8wZXEwZ252M2dkUzcxSTd4WEpRajNBdDdyNUl1aDdlTkRPSWhUVUtMNERwNWxzQVE9PQo=",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827988532"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aS9GTmRQNFFoQVpSNzhVN2FETml3K2pMcXdoSFNQOEhET2NpWU5Hbk1hQmVkREJaejErZUwvS1lxK25xWnRtYlFFMUlTUzF1M241QWtxRDhFN2tTa1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3OTY2CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNTUKMFBEcDJub2kzT3dmbmVPcnVISWcxV25zeXFQZlNJZmlSVERUUStEYm44dlV1Zk84emRSUi84OGxVY0NrcSs3bWV5dEZJekpaVjg4bEJ3VFJnNFpPRFE9PQo=",
+      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/828197854"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aS84U3ZOR2lXRS9LK202U3hjSTBIK2Vjai85ZmxHTFYrQVoveGRZK1pnZ0lMaGhMUDFUTUROM2hRUkxnVjVJTmpTcFNSb2VtTzBGbnlkdnFSS2N3aXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0MzM0CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNTQKcnVuVjYyWkhBSWFsWFQvT0lLeFArRGIyRHRIcGNvaEUrYmJuUC8wZXEwZ252M2dkUzcxSTd4WEpRajNBdDdyNUl1aDdlTkRPSWhUVUtMNERwNWxzQVE9PQo=",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827988532"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aS9GTmRQNFFoQVpSNzhVN2FETml3K2pMcXdoSFNQOEhET2NpWU5Hbk1hQmVkREJaejErZUwvS1lxK25xWnRtYlFFMUlTUzF1M241QWtxRDhFN2tTa1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3OTY2CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNTUKMFBEcDJub2kzT3dmbmVPcnVISWcxV25zeXFQZlNJZmlSVERUUStEYm44dlV1Zk84emRSUi84OGxVY0NrcSs3bWV5dEZJekpaVjg4bEJ3VFJnNFpPRFE9PQo=",
+      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/828197854"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aTVpQm5ReldudkROd1NsRXRMVHZoa1hCOXg4UWk0UHc3K3g1bFZIT0ZDVU10a1lmSWw5ZEYvMVhtMytFRGowSFhBYUltTExwaU43SWQ0WWo1OWxvMWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0NDk5CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU0X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS41NApiOWdjdk9sM3pPQU14aFlTTkliaEUzWDN5TjNJYk5zSzVQNU56MGwrS2VwdkowU2Z1OUsxUC81aHRBWk5IQUNQL09jVjNQOTZ5YkszMXk0bEY4WG1CUT09Cg==",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827989027"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aXdnZ3hCK2lsSEZMQ2xqN243VWRYUnBJWmZIaDhvdXpHRERlR2l4VlpNQVgrcWM3cG8xODhKVm1Qc2FzWm9wUVQ1MEVMRTliWXROY3NWbGN3YzVtREFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4MDYwCWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU1X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS41NQpXSFBOSXRENWRwZlVmYVprWEtjdVhReGppNGNrczRtU3k4SEdyaHd5TkNCcHdiSkExQTlPNkhzY2FJRDBJdlNKV0N6SzhrbElUSlordkhtQi9pUVpEdz09Cg==",
+      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/828198390"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aXlnVFZvK05VblgzVk4vMTJiOENKcFl4SGozaEJJUDQ1K2tBaEFkOVljeWcrRWxDV3ZObkxiSzZLU05peWFHZ2RBQ2F2cnU5OVFWc2hoYnpFRGxFeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0NDk5CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXItMC4xLjU0LTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS41NApJRWxIbXZyd0swMWE5R3RQa09KWmNhRFFYS3dRdlY0V1NKbU1GS0RPR0svc3FtMEJZTnpSSnBWdEp3TjJISmJPenluYzA4blRCYnd5Ym5pNHJuU3hDQT09Cg==",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827989738"
-    },
-    "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aXdheUhFNzAzSTk3TXo5MEhESCsxclA0dHdhODJ2QkpaMEpUWVNlRVIyclZudVgyMlJtMFFRSGlzQjhZR3hSR1QzeTdFWmJqbXJwdEJ5ZTF2RFlhY3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0NDk5CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjU0CnM0RDF1aHVKU2hxNmZXWE1kUkNIeUZnLzJTVHkvTlR4MFZWTDBPL1JKb0ZEU3dWUVFpcllWL0g3WUVLSkc0NVBGK1FYMVpzcm1Ld05YK3BPckVCRENnPT0K",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827990374"
-    },
-    "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aXdheUhFNzAzSTk3TXo5MEhESCsxclA0dHdhODJ2QkpaMEpUWVNlRVIyclZudVgyMlJtMFFRSGlzQjhZR3hSR1QzeTdFWmJqbXJwdEJ5ZTF2RFlhY3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0NDk5CWZpbGU6VHZhcm8gSVBUViBQbGF5ZXJfMC4xLjU0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjU0CnM0RDF1aHVKU2hxNmZXWE1kUkNIeUZnLzJTVHkvTlR4MFZWTDBPL1JKb0ZEU3dWUVFpcllWL0g3WUVLSkc0NVBGK1FYMVpzcm1Ld05YK3BPckVCRENnPT0K",
-      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/827990374"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnhseGVGS2k5aStqNmNMMTZLN3Z4M1UzQURJV3VyODlQVlluQmxOSE9ETkR1b3lXSlczM3NwVUFIRDByU3BKdTJIbFBsZXdBWXhZdjBqelZyVmJQV2RrZTZLaHR2cFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4MDYwCWZpbGU6VHZhcm8gSVBUViBQbGF5ZXItMC4xLjU1LTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS41NQpRZ3VLQjNjNTdPbUVBdXptdlJCOFlWY3g3NXFrODBvQUpFYVZ5dXlJMENrNGpTeFlTYUV4Qjh1c1BOcGFpclpPMW5QL2tSdklxYitlcnNQcFhCdk9DQT09Cg==",
+      "url": "https://api.github.com/repos/Tvaro-Labs/tvaro-iptv-releases/releases/assets/828198832"
     }
   }
 }
