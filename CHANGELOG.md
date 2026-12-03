@@ -6,16 +6,11 @@
 
 - Series open and play
 
-## 0.1.52 — Desktop — 2026-12-03
-
-### Improved
-
-- Movie and series pages use the same buttons as Home
-- My List uses a plus that turns into a tick
+## 0.1.53 — Desktop — 2026-12-03
 
 ### Fixed
 
-- The live picture no longer has a band across it
+- Series open and play
 
 ## 0.1.58 — Samsung TV — 2026-12-03
 
