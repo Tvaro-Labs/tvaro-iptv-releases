@@ -1,10 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.59 — Android — 2026-12-03
+## 0.1.60 — Android — 2026-12-03
 
 ### Fixed
 
-- Fire TV shows the app name large across the home screen tile
+- Series open and play
 
 ## 0.1.52 — Desktop — 2026-12-03
 
