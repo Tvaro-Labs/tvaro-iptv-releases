@@ -30,12 +30,13 @@
 - Resuming a movie or episode stays at the saved position
 - Saved shows and continue watching open again after the update
 
-## 0.1.54 — LG TV — 2026-12-03
+## 0.1.55 — LG TV — 2026-12-03
 
 ### Fixed
 
-- Series in your library open again after the app updates
-- A current LG TV keeps the full home screen and animations
+- A current LG TV keeps the current app
+- Subtitles stay available when the next video starts
+- Saved shows and continue watching open again after the update
 
 ## 0.1.29 — TV Manager — 2026-11-23
 
