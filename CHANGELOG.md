@@ -17,16 +17,11 @@
 
 - The live picture no longer has a band across it
 
-## 0.1.56 — Samsung TV — 2026-12-03
+## 0.1.57 — Samsung TV — 2026-12-03
 
 ### Fixed
 
-- Pointing at a category no longer opens the side menu
-- The programme title is easier to read while you watch
-
-### Improved
-
-- My List and selected categories look the same on every screen
+- The small player shows the whole picture
 
 ## 0.1.56 — LG TV — 2026-12-03
 
