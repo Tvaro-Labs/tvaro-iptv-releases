@@ -22,12 +22,13 @@
 - Moving the mouse over the Home rows no longer scrolls the page
 - Bug fixes and performance improvements
 
-## 0.1.54 — Samsung TV — 2026-12-03
+## 0.1.55 — Samsung TV — 2026-12-03
 
 ### Fixed
 
-- Series in your library open again after the app updates
-- A current Samsung TV keeps the full home screen and animations
+- A current Samsung TV keeps the current app
+- Resuming a movie or episode stays at the saved position
+- Saved shows and continue watching open again after the update
 
 ## 0.1.54 — LG TV — 2026-12-03
 
