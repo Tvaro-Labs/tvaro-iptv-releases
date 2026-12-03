@@ -1,10 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.60 — Android — 2026-12-03
+## 0.1.61 — Android — 2026-12-03
 
-### Fixed
+### New
 
-- Series open and play
+- A private connection can be added while signing in
 
 ## 0.1.53 — Desktop — 2026-12-03
 
