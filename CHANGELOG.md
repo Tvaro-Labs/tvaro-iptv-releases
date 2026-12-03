@@ -6,11 +6,11 @@
 
 - A private connection can be added while signing in
 
-## 0.1.53 — Desktop — 2026-12-03
+## 0.1.54 — Desktop — 2026-12-03
 
-### Fixed
+### New
 
-- Series open and play
+- A private connection can be added while signing in
 
 ## 0.1.58 — Samsung TV — 2026-12-03
 
