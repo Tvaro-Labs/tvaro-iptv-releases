@@ -1,10 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.56 — Android — 2026-12-02
+## 0.1.57 — Android — 2026-12-03
 
 ### Fixed
 
-- The full picture shows on Fire TV and Android TV
+- Fire TV shows the wide app banner on the home screen
 
 ## 0.1.51 — Desktop — 2026-12-01
 
