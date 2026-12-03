@@ -30,13 +30,16 @@
 - Resuming a movie or episode stays at the saved position
 - Saved shows and continue watching open again after the update
 
-## 0.1.55 — LG TV — 2026-12-03
+## 0.1.56 — LG TV — 2026-12-03
 
 ### Fixed
 
-- A current LG TV keeps the current app
-- Subtitles stay available when the next video starts
-- Saved shows and continue watching open again after the update
+- Pointing at a category no longer opens the side menu
+- The programme title is easier to read while you watch
+
+### Improved
+
+- My List and selected categories look the same on every screen
 
 ## 0.1.30 — TV Manager — 2026-12-03
 
