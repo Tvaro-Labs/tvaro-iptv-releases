@@ -23,16 +23,11 @@
 
 - The small player shows the whole picture
 
-## 0.1.56 — LG TV — 2026-12-03
+## 0.1.57 — LG TV — 2026-12-03
 
 ### Fixed
 
-- Pointing at a category no longer opens the side menu
-- The programme title is easier to read while you watch
-
-### Improved
-
-- My List and selected categories look the same on every screen
+- Series open and play
 
 ## 0.1.30 — TV Manager — 2026-12-03
 
