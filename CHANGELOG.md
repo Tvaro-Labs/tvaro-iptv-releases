@@ -6,11 +6,15 @@
 
 - A private connection can be added while signing in
 
-## 0.1.54 — Desktop — 2026-12-03
+## 0.1.55 — Desktop — 2026-12-03
 
 ### New
 
-- A private connection can be added while signing in
+- A proxy can be added while signing in
+
+### Improved
+
+- Adding a private connection while signing in looks like the rest of the app
 
 ## 0.1.58 — Samsung TV — 2026-12-03
 
