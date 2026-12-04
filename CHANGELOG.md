@@ -1,14 +1,12 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.62 — Android — 2026-12-03
-
-### New
-
-- A proxy can be added while signing in
+## 0.1.63 — Android — 2026-12-04
 
 ### Improved
 
-- Adding a private connection while signing in looks like the rest of the app
+- Opens faster and scrolls more smoothly with large playlists
+- Smoother on Android TV and Fire TV
+- A larger Tvaro logo on the TV home screen
 
 ## 0.1.55 — Desktop — 2026-12-03
 
