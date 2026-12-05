@@ -1,12 +1,10 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.64 — Android — 2026-12-05
+## 0.1.65 — Android — 2026-12-05
 
-### Improved
+### Fixed
 
-- A refreshed welcome screen
-- A simpler first-time setup
-- The background pattern now follows right-to-left languages
+- Bug fixes and performance improvements
 
 ## 0.1.57 — Desktop — 2026-12-05
 
