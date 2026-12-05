@@ -8,14 +8,13 @@
 - A simpler first-time setup
 - The background pattern now follows right-to-left languages
 
-## 0.1.56 — Desktop — 2026-12-05
+## 0.1.57 — Desktop — 2026-12-05
 
 ### Improved
 
-- Opens faster and starts live channels sooner
-- Works the way a desktop app should with the mouse, keyboard and touchpad
-- Larger windows show more, and your volume is remembered
-- [Mac] A full app menu in English and Arabic
+- A refreshed welcome screen
+- A simpler first-time setup
+- The background pattern now follows right-to-left languages
 
 ## 0.1.58 — Samsung TV — 2026-12-03
 
