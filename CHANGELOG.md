@@ -1,12 +1,12 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.63 — Android — 2026-12-04
+## 0.1.64 — Android — 2026-12-05
 
 ### Improved
 
-- Opens faster and scrolls more smoothly with large playlists
-- Smoother on Android TV and Fire TV
-- A larger Tvaro logo on the TV home screen
+- A refreshed welcome screen
+- A simpler first-time setup
+- The background pattern now follows right-to-left languages
 
 ## 0.1.56 — Desktop — 2026-12-05
 
