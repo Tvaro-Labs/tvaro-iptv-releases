@@ -8,15 +8,14 @@
 - Smoother on Android TV and Fire TV
 - A larger Tvaro logo on the TV home screen
 
-## 0.1.55 — Desktop — 2026-12-03
-
-### New
-
-- A proxy can be added while signing in
+## 0.1.56 — Desktop — 2026-12-05
 
 ### Improved
 
-- Adding a private connection while signing in looks like the rest of the app
+- Opens faster and starts live channels sooner
+- Works the way a desktop app should with the mouse, keyboard and touchpad
+- Larger windows show more, and your volume is remembered
+- [Mac] A full app menu in English and Arabic
 
 ## 0.1.58 — Samsung TV — 2026-12-03
 
