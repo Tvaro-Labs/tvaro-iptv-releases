@@ -6,13 +6,11 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.57 — Desktop — 2026-12-05
+## 0.1.58 — Desktop — 2026-12-06
 
-### Improved
+### Fixed
 
-- A refreshed welcome screen
-- A simpler first-time setup
-- The background pattern now follows right-to-left languages
+- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
 
 ## 0.1.59 — Samsung TV — 2026-12-06
 
