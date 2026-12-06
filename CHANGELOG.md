@@ -1,10 +1,11 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.65 — Android — 2026-12-05
+## 0.1.66 — Android — 2026-12-06
 
 ### Fixed
 
-- Bug fixes and performance improvements
+- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
+- Live TV continues sooner after a short pause
 
 ## 0.1.58 — Desktop — 2026-12-06
 
