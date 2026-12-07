@@ -7,11 +7,17 @@
 - Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
 - Live TV continues sooner after a short pause
 
-## 0.1.58 — Desktop — 2026-12-06
+## 0.1.59 — Desktop — 2026-12-07
+
+### Improved
+
+- Text is easier to read in small windows, and you can make everything bigger or smaller with Ctrl and + or − (Cmd on Mac)
+- Browse rows with the arrows on their edges, and they loop smoothly back to the start
+- Double-click the picture to switch to full screen
 
 ### Fixed
 
-- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
+- Bug fixes and performance improvements
 
 ## 0.1.59 — Samsung TV — 2026-12-06
 
