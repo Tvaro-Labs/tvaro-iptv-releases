@@ -30,16 +30,11 @@
 
 - Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
 
-## 0.1.58 — LG TV — 2026-12-06
-
-### Improved
-
-- Search responds faster while you type
-- Channel lists are saved more reliably on the TV, so the app starts faster
+## 0.1.59 — LG TV — 2026-12-22
 
 ### Fixed
 
-- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
+- Tvaro opens right away when you press its icon
 
 ## 0.1.30 — TV Manager — 2026-12-03
 
