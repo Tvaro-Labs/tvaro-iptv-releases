@@ -30,12 +30,11 @@
 
 - Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
 
-## 0.1.61 — LG TV — 2026-12-31
+## 0.1.62 — LG TV — 2026-12-31
 
 ### Improved
 
-- Your accounts and settings stay saved, even when the TV is low on storage
-- Channel lists take up less space on your TV
+- More storage stays free on your TV, so the app keeps working smoothly
 
 ### Fixed
 
