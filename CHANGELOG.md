@@ -31,11 +31,12 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.62 — LG TV — 2026-12-31
+## 0.1.63 — LG TV — 2027-01-01
 
 ### Improved
 
-- More storage stays free on your TV, so the app keeps working smoothly
+- The app opens more reliably
+- Channels and movies start faster after you open the app
 
 ### Fixed
 
