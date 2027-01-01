@@ -10,7 +10,7 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.59 — Desktop — 2026-12-07
+## 0.1.60 — Desktop — 2027-01-01
 
 ### Improved
 
