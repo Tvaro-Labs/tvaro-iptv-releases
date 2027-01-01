@@ -19,16 +19,17 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.59 — Samsung TV — 2026-12-06
+## 0.1.60 — Samsung TV — 2027-01-01
 
 ### Improved
 
-- Search responds faster while you type
-- Channel lists are saved more reliably on the TV, so the app starts faster
+- Your accounts and settings stay saved, even when the TV is low on storage
+- Channel lists take up less space on your TV
+- Movie and series ratings show up for more providers
 
 ### Fixed
 
-- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
+- Bug fixes and performance improvements
 
 ## 0.1.62 — LG TV — 2026-12-31
 
