@@ -1,11 +1,14 @@
 # Tvaro IPTV Player changelog
 
-## 0.1.66 — Android — 2026-12-06
+## 0.1.67 — Android — 2027-01-01
+
+### Improved
+
+- The app icon and banner now show in full on Android TV and Google TV home screens
 
 ### Fixed
 
-- Live TV keeps playing smoothly through short pauses from the provider instead of repeating the same scene
-- Live TV continues sooner after a short pause
+- Bug fixes and performance improvements
 
 ## 0.1.59 — Desktop — 2026-12-07
 
