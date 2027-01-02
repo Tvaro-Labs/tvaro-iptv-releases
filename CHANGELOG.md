@@ -22,13 +22,7 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.60 — Samsung TV — 2027-01-01
-
-### Improved
-
-- Your accounts and settings stay saved, even when the TV is low on storage
-- Channel lists take up less space on your TV
-- Movie and series ratings show up for more providers
+## 0.1.61 — Samsung TV — 2027-01-02
 
 ### Fixed
 
