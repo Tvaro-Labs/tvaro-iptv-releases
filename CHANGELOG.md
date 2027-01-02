@@ -28,12 +28,7 @@
 
 - Bug fixes and performance improvements
 
-## 0.1.63 — LG TV — 2027-01-01
-
-### Improved
-
-- The app opens more reliably
-- Channels and movies start faster after you open the app
+## 0.1.64 — LG TV — 2027-01-02
 
 ### Fixed
 
